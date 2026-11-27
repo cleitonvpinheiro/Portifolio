@@ -2,10 +2,10 @@ require('dotenv').config();
 const express = require('express');
 const bodyParser = require('body-parser');
 const cors = require('cors');
-const nodemailer = require('nodemailer');
 const path = require('path');
 const fs = require('fs');
 const crypto = require('crypto');
+const sendEmailFunction = require('./netlify/functions/send-email');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -28,6 +28,24 @@ const publicDir =
 app.use(express.static(publicDir));
 
 const visitsFilePath = path.join(__dirname, 'visits.json');
+
+app.post('/api/send-email', async (req, res) => {
+  try {
+    const result = await sendEmailFunction.handler({
+      httpMethod: 'POST',
+      isBase64Encoded: false,
+      body: JSON.stringify(req.body || {}),
+    });
+
+    Object.entries(result.headers || {}).forEach(([name, value]) => {
+      res.set(name, value);
+    });
+    res.status(result.statusCode).send(result.body);
+  } catch (error) {
+    console.error('Contact email request failed:', error.message);
+    res.status(500).json({ error: 'email_delivery_failed' });
+  }
+});
 
 function readVisitsData() {
   try {

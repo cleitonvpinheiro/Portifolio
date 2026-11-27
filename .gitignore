@@ -3,3 +3,6 @@ server.old
 server.js
 visits.json
 node_modules
+.env
+.env.*
+!.env.example

@@ -1,30 +1,56 @@
-// Configurações Gerais
 const CONFIG = {
-    GITHUB_USERNAME: 'cleitonvpinheiro',
     WHATSAPP: {
         NUMBER: '5541988412058',
         MESSAGE: 'Olá! Vim através do seu portfólio e gostaria de conversar.',
     },
-    SKILLS: [
-        { skill: 'JavaScript', level: 80 },
-        { skill: 'CSS', level: 70 },
-        { skill: 'React', level: 85 },
-    ],
-    PROJECTS: [
-        {
-            title: 'Projeto 1',
-            description: 'Descrição breve do projeto',
-            technologies: ['HTML', 'CSS', 'JavaScript'],
-            link: '#',
-        },
-        {
-            title: 'Projeto 2',
-            description: 'Descrição breve do projeto',
-            technologies: ['React', 'Node.js'],
-            link: '#',
-        },
-    ],
 };
+
+const FEATURED_PROJECTS = [
+    {
+        title: 'Portal RH',
+        description: {
+            pt: 'Portal interno para RH que reúne solicitações de férias, gestão de EPIs, recrutamento, avaliações e onboarding.',
+            en: 'An internal HR portal bringing together vacation requests, PPE management, recruiting, performance reviews, and onboarding.',
+            es: 'Portal interno de RR. HH. que reúne solicitudes de vacaciones, gestión de EPI, selección, evaluaciones e incorporación.',
+        },
+        categories: ['web'],
+        technologies: ['HTML', 'CSS', 'JavaScript'],
+        url: 'https://github.com/cleitonvpinheiro/portalFormularios',
+    },
+    {
+        title: 'GLPI Preventiva API',
+        description: {
+            pt: 'API em Node.js e Express para automatizar chamados e manutenções preventivas no GLPI, com notificações por WhatsApp e e-mail.',
+            en: 'A Node.js and Express API for automating GLPI tickets and preventive maintenance, with WhatsApp and email notifications.',
+            es: 'API en Node.js y Express para automatizar tickets y mantenimientos preventivos en GLPI, con notificaciones por WhatsApp y correo.',
+        },
+        categories: ['api'],
+        technologies: ['Node.js', 'Express', 'GLPI', 'WhatsApp'],
+        url: 'https://github.com/cleitonvpinheiro/API_GLPI',
+    },
+    {
+        title: 'Sistema de Pesquisa de Satisfação',
+        description: {
+            pt: 'Plataforma web e mobile para coletar e analisar feedback, com totem de autoatendimento, app Android e painel administrativo.',
+            en: 'A web and mobile feedback platform with a self-service kiosk, Android app, and administration dashboard.',
+            es: 'Plataforma web y móvil para recopilar y analizar opiniones, con tótem de autoservicio, app para Android y panel administrativo.',
+        },
+        categories: ['web', 'mobile'],
+        technologies: ['Node.js', 'React Native', 'TypeScript'],
+        url: 'https://github.com/cleitonvpinheiro/pesquisadesatisfacao',
+    },
+    {
+        title: 'Gestão de Entregas',
+        description: {
+            pt: 'Sistema para agendar e acompanhar entregas, com links temporários para fornecedores, conferência de notas fiscais e relatórios.',
+            en: 'A delivery scheduling and tracking system with temporary supplier links, invoice checking, and reporting.',
+            es: 'Sistema para programar y seguir entregas, con enlaces temporales para proveedores, revisión de facturas e informes.',
+        },
+        categories: ['web'],
+        technologies: ['JavaScript', 'PHP 8', 'SQLite', 'REST API'],
+        url: 'https://github.com/cleitonvpinheiro/gestaoentrega',
+    },
+];
 
 const I18N = {
     pt: {
@@ -34,7 +60,9 @@ const I18N = {
         'meta.og_description': 'Desenvolvedor Full Stack especializado em JavaScript, React, Node.js e Python.',
         'accessibility.skip_main': 'Pular para o conteúdo principal',
         'accessibility.skip_nav': 'Pular para a navegação',
-        'nav.role': 'Full Stack Developer',
+        'nav.open_menu': 'Abrir menu',
+        'nav.close_menu': 'Fechar menu',
+        'nav.role': 'Desenvolvedor Full Stack',
         'nav.home': 'Início',
         'nav.about': 'Sobre',
         'nav.experience': 'Experiência',
@@ -42,16 +70,13 @@ const I18N = {
         'nav.projects': 'Projetos',
         'nav.contact': 'Contato',
         'home.greeting': 'Olá, eu sou',
-        'home.title': 'Full Stack Developer',
-        'home.description': 'Transformo ideias em soluções digitais inovadoras. Especializado em desenvolvimento web moderno com foco em experiência do usuário e performance.',
+        'home.title': 'Desenvolvedor Full Stack',
+        'home.description': 'Desenvolvo aplicações web e mobile, APIs e automações, combinando minha experiência em infraestrutura de TI com soluções de software.',
         'home.cta_projects': 'Ver Projetos',
         'home.cta_contact': 'Entre em Contato',
         'home.available': 'Disponível para projetos',
         'about.title': 'Sobre Mim',
         'about.subtitle': 'Conheça minha jornada e paixão por tecnologia',
-        'about.stat_experience': 'Anos de Experiência',
-        'about.stat_projects': 'Projetos Concluídos',
-        'about.stat_dedication': 'Dedicação',
         'about.history_title': 'Minha História',
         'about.p1': 'Sou Desenvolvedor Full Stack com background em infraestrutura de TI, combinando base técnica sólida com experiência prática em desenvolvimento de software. Minha transição para desenvolvimento fortaleceu minha capacidade de resolução de problemas, visão sistêmica e foco na construção de soluções escaláveis e eficientes.',
         'about.p2': 'Desenvolvo aplicações web e mobile utilizando JavaScript e TypeScript, atuando com Node.js no back-end e React Native no desenvolvimento mobile multiplataforma. Construo APIs REST, implemento regras de negócio, realizo integração com bancos de dados e estruturo sistemas completos, do front-end ao back-end.',
@@ -68,7 +93,7 @@ const I18N = {
         'experience.subtitle': 'Minha trajetória profissional e conquistas',
         'experience.job1_period': '2021 - Presente',
         'experience.job1_title': 'Analista de Infraestrutura de TI',
-        'experience.job1_company': 'Empresa Atual',
+        'experience.job1_company': 'Infraestrutura de TI',
         'experience.job1_description': 'Responsável pela gestão e manutenção da infraestrutura de TI, incluindo servidores, redes e sistemas. Implementação de soluções automatizadas e otimização de processos.',
         'experience.skill_networks': 'Redes',
         'experience.skill_virtualization': 'Virtualização',
@@ -81,20 +106,22 @@ const I18N = {
         'experience.job3_company': 'Desenvolvimento Contínuo',
         'experience.job3_description': 'Constantemente aprimorando habilidades através de cursos, certificações e projetos pessoais. Foco em tecnologias modernas e melhores práticas de desenvolvimento.',
         'skills.title': 'Habilidades Técnicas',
-        'skills.subtitle': 'Tecnologias e ferramentas que domino',
+        'skills.subtitle': 'Tecnologias utilizadas em projetos',
         'skills.frontend': 'Frontend',
         'skills.backend': 'Backend',
         'skills.tools': 'Ferramentas',
         'projects.title': 'Projetos em Destaque',
-        'projects.subtitle': 'Alguns dos meus trabalhos mais recentes',
+        'projects.subtitle': 'Soluções que desenvolvi para desafios reais',
         'projects.filter_all': 'Todos',
         'projects.filter_web': 'Web Apps',
         'projects.filter_mobile': 'Mobile',
         'projects.filter_api': 'APIs',
+        'projects.category_web': 'Aplicação web',
+        'projects.category_mobile': 'Web e mobile',
+        'projects.category_api': 'API e integrações',
         'projects.cta_text': 'Interessado em ver mais?',
         'projects.cta_github': 'Ver no GitHub',
         'projects.cta_contact': 'Vamos Conversar',
-        'projects.view': 'Ver Projeto',
         'projects.no_description': 'Sem descrição',
         'projects.view_github': 'Ver no GitHub',
         'contact.title': 'Vamos Trabalhar Juntos?',
@@ -140,6 +167,8 @@ const I18N = {
         'meta.og_description': 'Full Stack Developer specialized in JavaScript, React, Node.js and Python.',
         'accessibility.skip_main': 'Skip to main content',
         'accessibility.skip_nav': 'Skip to navigation',
+        'nav.open_menu': 'Open menu',
+        'nav.close_menu': 'Close menu',
         'nav.role': 'Full Stack Developer',
         'nav.home': 'Home',
         'nav.about': 'About',
@@ -149,15 +178,12 @@ const I18N = {
         'nav.contact': 'Contact',
         'home.greeting': "Hi, I'm",
         'home.title': 'Full Stack Developer',
-        'home.description': 'I turn ideas into innovative digital solutions. Specialized in modern web development with a focus on user experience and performance.',
+        'home.description': 'I build web and mobile applications, APIs, and automations, combining my IT infrastructure background with practical software development.',
         'home.cta_projects': 'View Projects',
         'home.cta_contact': 'Get in Touch',
         'home.available': 'Available for projects',
         'about.title': 'About Me',
         'about.subtitle': 'Get to know my journey and passion for technology',
-        'about.stat_experience': 'Years of Experience',
-        'about.stat_projects': 'Completed Projects',
-        'about.stat_dedication': 'Dedication',
         'about.history_title': 'My Story',
         'about.p1': "I'm a Full Stack Developer with a background in IT infrastructure, combining a solid technical foundation with hands-on software development experience. Moving into development strengthened my problem-solving ability, systems thinking, and focus on building scalable, efficient solutions.",
         'about.p2': 'I build web and mobile applications using JavaScript and TypeScript, working with Node.js on the back end and React Native for cross-platform mobile development. I design REST APIs, implement business rules, integrate with databases, and architect end-to-end systems from front end to back end.',
@@ -174,7 +200,7 @@ const I18N = {
         'experience.subtitle': 'My professional journey and achievements',
         'experience.job1_period': '2021 - Present',
         'experience.job1_title': 'IT Infrastructure Analyst',
-        'experience.job1_company': 'Current Company',
+        'experience.job1_company': 'IT Infrastructure',
         'experience.job1_description': 'Responsible for managing and maintaining IT infrastructure, including servers, networks, and systems. Implementing automated solutions and optimizing processes.',
         'experience.skill_networks': 'Networks',
         'experience.skill_virtualization': 'Virtualization',
@@ -187,20 +213,22 @@ const I18N = {
         'experience.job3_company': 'Continuous Development',
         'experience.job3_description': 'Continuously improving skills through courses, certifications and personal projects. Focused on modern technologies and development best practices.',
         'skills.title': 'Technical Skills',
-        'skills.subtitle': 'Technologies and tools I work with',
+        'skills.subtitle': 'Technologies used in projects',
         'skills.frontend': 'Frontend',
         'skills.backend': 'Backend',
         'skills.tools': 'Tools',
         'projects.title': 'Featured Projects',
-        'projects.subtitle': 'Some of my latest work',
+        'projects.subtitle': 'Solutions built to solve real challenges',
         'projects.filter_all': 'All',
         'projects.filter_web': 'Web Apps',
         'projects.filter_mobile': 'Mobile',
         'projects.filter_api': 'APIs',
+        'projects.category_web': 'Web application',
+        'projects.category_mobile': 'Web and mobile',
+        'projects.category_api': 'API and integrations',
         'projects.cta_text': 'Interested in seeing more?',
         'projects.cta_github': 'View on GitHub',
         'projects.cta_contact': "Let's Talk",
-        'projects.view': 'View Project',
         'projects.no_description': 'No description',
         'projects.view_github': 'View on GitHub',
         'contact.title': "Let's Work Together?",
@@ -246,7 +274,9 @@ const I18N = {
         'meta.og_description': 'Desarrollador Full Stack especializado en JavaScript, React, Node.js y Python.',
         'accessibility.skip_main': 'Saltar al contenido principal',
         'accessibility.skip_nav': 'Saltar a la navegación',
-        'nav.role': 'Full Stack Developer',
+        'nav.open_menu': 'Abrir menú',
+        'nav.close_menu': 'Cerrar menú',
+        'nav.role': 'Desarrollador Full Stack',
         'nav.home': 'Inicio',
         'nav.about': 'Sobre mí',
         'nav.experience': 'Experiencia',
@@ -254,16 +284,13 @@ const I18N = {
         'nav.projects': 'Proyectos',
         'nav.contact': 'Contacto',
         'home.greeting': 'Hola, soy',
-        'home.title': 'Full Stack Developer',
-        'home.description': 'Transformo ideas en soluciones digitales innovadoras. Especializado en desarrollo web moderno con enfoque en experiencia de usuario y rendimiento.',
+        'home.title': 'Desarrollador Full Stack',
+        'home.description': 'Desarrollo aplicaciones web y móviles, APIs y automatizaciones, combinando mi experiencia en infraestructura de TI con soluciones de software.',
         'home.cta_projects': 'Ver Proyectos',
         'home.cta_contact': 'Contactar',
         'home.available': 'Disponible para proyectos',
         'about.title': 'Sobre mí',
         'about.subtitle': 'Conoce mi trayectoria y pasión por la tecnología',
-        'about.stat_experience': 'Años de Experiencia',
-        'about.stat_projects': 'Proyectos Completados',
-        'about.stat_dedication': 'Dedicación',
         'about.history_title': 'Mi Historia',
         'about.p1': 'Soy Desarrollador Full Stack con experiencia en infraestructura de TI, combinando una base técnica sólida con experiencia práctica en desarrollo de software. Mi transición al desarrollo fortaleció mi capacidad de resolución de problemas, visión sistémica y enfoque en construir soluciones escalables y eficientes.',
         'about.p2': 'Desarrollo aplicaciones web y móviles utilizando JavaScript y TypeScript, trabajando con Node.js en el back-end y React Native en el desarrollo móvil multiplataforma. Construyo APIs REST, implemento reglas de negocio, integro bases de datos y estructuro sistemas de punta a punta.',
@@ -280,7 +307,7 @@ const I18N = {
         'experience.subtitle': 'Mi trayectoria profesional y logros',
         'experience.job1_period': '2021 - Presente',
         'experience.job1_title': 'Analista de Infraestructura de TI',
-        'experience.job1_company': 'Empresa Actual',
+        'experience.job1_company': 'Infraestructura de TI',
         'experience.job1_description': 'Responsable de la gestión y mantenimiento de la infraestructura de TI, incluyendo servidores, redes y sistemas. Implementación de soluciones automatizadas y optimización de procesos.',
         'experience.skill_networks': 'Redes',
         'experience.skill_virtualization': 'Virtualización',
@@ -293,20 +320,22 @@ const I18N = {
         'experience.job3_company': 'Desarrollo Continuo',
         'experience.job3_description': 'Mejorando constantemente habilidades mediante cursos, certificaciones y proyectos personales. Enfoque en tecnologías modernas y mejores prácticas de desarrollo.',
         'skills.title': 'Habilidades Técnicas',
-        'skills.subtitle': 'Tecnologías y herramientas que domino',
+        'skills.subtitle': 'Tecnologías utilizadas en proyectos',
         'skills.frontend': 'Frontend',
         'skills.backend': 'Backend',
         'skills.tools': 'Herramientas',
         'projects.title': 'Proyectos Destacados',
-        'projects.subtitle': 'Algunos de mis trabajos más recientes',
+        'projects.subtitle': 'Soluciones desarrolladas para desafíos reales',
         'projects.filter_all': 'Todos',
         'projects.filter_web': 'Web Apps',
         'projects.filter_mobile': 'Mobile',
         'projects.filter_api': 'APIs',
+        'projects.category_web': 'Aplicación web',
+        'projects.category_mobile': 'Web y móvil',
+        'projects.category_api': 'API e integraciones',
         'projects.cta_text': '¿Te interesa ver más?',
         'projects.cta_github': 'Ver en GitHub',
         'projects.cta_contact': 'Hablemos',
-        'projects.view': 'Ver Proyecto',
         'projects.no_description': 'Sin descripción',
         'projects.view_github': 'Ver en GitHub',
         'contact.title': '¿Trabajamos Juntos?',
@@ -361,6 +390,7 @@ const CV_FILES = {
 let currentLang = 'pt';
 let typeWriterInstance = null;
 let currentTheme = 'light';
+let activeProjectFilter = 'all';
 
 // Função para Animação de Digitação
 class TypeWriter {
@@ -513,6 +543,15 @@ function applyTranslations(lang) {
         if (!t) return;
         el.setAttribute('placeholder', t);
     });
+
+    document.querySelectorAll('[data-i18n-aria-label]').forEach(el => {
+        let key = el.getAttribute('data-i18n-aria-label');
+        if (el.classList.contains('nav-toggle') && el.getAttribute('aria-expanded') === 'true') {
+            key = 'nav.close_menu';
+        }
+        const t = dict[key] ?? fallback[key];
+        if (t) el.setAttribute('aria-label', t);
+    });
 }
 
 function updateTyped(lang) {
@@ -564,7 +603,6 @@ function initLangSelector() {
 
             // 🔥 re-renderiza textos dinâmicos
             renderProjects();
-            fetchGitHubRepos();
             setupWhatsAppLink();
 
             const dd = flag.closest('.dropdown');
@@ -600,59 +638,96 @@ async function initCVButtons() {
     if (btnEn) btnEn.href = CV_FILES.en;
 }
 
-// Função para Renderizar Barras de Habilidades
-function renderSkillBars() {
-    const skillsContainer = document.getElementById('skills-container');
-    if (!skillsContainer) return;
-
-    CONFIG.SKILLS.forEach(({ skill, level }) => {
-        const skillBar = document.createElement('div');
-        skillBar.classList.add('skill-bar');
-        
-        // Adicionando ícones às habilidades
-        const icon = skill === 'JavaScript' ? 'fab fa-js' :
-                     skill === 'CSS' ? 'fab fa-css3-alt' :
-                     skill === 'React' ? 'fab fa-react' : 'fas fa-cogs';
-        
-        skillBar.innerHTML = `
-            <div class="skill-info">
-                <span><i class="${icon}"></i> ${skill}</span>
-                <span>${level}%</span>
-            </div>
-            <div class="skill-progress">
-                <div class="skill-fill" style="width: 0;"></div>
-            </div>
-        `;
-        skillsContainer.appendChild(skillBar);
-
-        // Usando setTimeout para a animação da barra de habilidades
-        setTimeout(() => {
-            skillBar.querySelector('.skill-fill').style.width = `${level}%`;
-        }, 100);
-    });
-}
-
-// Função para Renderizar Projetos
 function renderProjects() {
     const projectsContainer = document.getElementById('projects-container');
     if (!projectsContainer) return;
 
     projectsContainer.innerHTML = '';
 
-    CONFIG.PROJECTS.forEach(({ title, description, technologies, link }) => {
-        const card = document.createElement('div');
+    FEATURED_PROJECTS
+        .filter(project => activeProjectFilter === 'all' || project.categories.includes(activeProjectFilter))
+        .forEach(project => {
+        const card = document.createElement('article');
         card.classList.add('project-card');
-        card.innerHTML = `
-            <h3>${title}</h3>
-            <p>${description}</p>
-            <div class="project-tech">
-                ${technologies.map(tech => `<span>${tech}</span>`).join('')}
-            </div>
-            <a href="${link}" class="btn" target="_blank">
-                ${I18N[currentLang]['projects.view']}
-            </a>
-        `;
+        const info = document.createElement('div');
+        info.classList.add('project-info');
+
+        const category = document.createElement('span');
+        category.classList.add('project-category');
+        const categoryKey = project.categories.includes('api')
+            ? 'projects.category_api'
+            : project.categories.includes('mobile')
+                ? 'projects.category_mobile'
+                : 'projects.category_web';
+        category.textContent = I18N[currentLang][categoryKey];
+
+        const title = document.createElement('h3');
+        title.textContent = project.title;
+
+        const description = document.createElement('p');
+        description.textContent = project.description[currentLang];
+
+        const technologies = document.createElement('div');
+        technologies.classList.add('project-tech');
+        project.technologies.forEach(technology => {
+            const tag = document.createElement('span');
+            tag.classList.add('tech-tag');
+            tag.textContent = technology;
+            technologies.appendChild(tag);
+        });
+
+        const link = document.createElement('a');
+        link.classList.add('project-link');
+        link.href = project.url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        const githubIcon = document.createElement('i');
+        githubIcon.classList.add('fab', 'fa-github');
+        githubIcon.setAttribute('aria-hidden', 'true');
+        link.append(githubIcon, document.createTextNode(I18N[currentLang]['projects.view_github']));
+
+        info.append(category, title, description, technologies, link);
+        card.appendChild(info);
         projectsContainer.appendChild(card);
+    });
+}
+
+function setupProjectFilters() {
+    const filterButtons = document.querySelectorAll('.filter-btn[data-filter]');
+    filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            activeProjectFilter = button.dataset.filter;
+            filterButtons.forEach(filterButton => {
+                const isActive = filterButton === button;
+                filterButton.classList.toggle('active', isActive);
+                filterButton.setAttribute('aria-pressed', String(isActive));
+            });
+            renderProjects();
+        });
+    });
+}
+
+function setupMobileNavigation() {
+    const toggle = document.querySelector('.nav-toggle');
+    const navLinks = document.getElementById('primary-navigation');
+    if (!toggle || !navLinks) return;
+
+    const setOpen = isOpen => {
+        navLinks.classList.toggle('active', isOpen);
+        toggle.classList.toggle('active', isOpen);
+        toggle.setAttribute('aria-expanded', String(isOpen));
+        const key = isOpen ? 'nav.close_menu' : 'nav.open_menu';
+        toggle.setAttribute('aria-label', I18N[currentLang][key]);
+    };
+
+    toggle.addEventListener('click', () => {
+        setOpen(toggle.getAttribute('aria-expanded') !== 'true');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => setOpen(false));
+    });
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape') setOpen(false);
     });
 }
 
@@ -667,68 +742,43 @@ function setupWhatsAppLink() {
     whatsappLink.innerHTML = `<i class="fab fa-whatsapp"></i> ${I18N[currentLang]['contact.whatsapp_cta']}`;
 }
 
-// Função para Buscar Repositórios do GitHub
-async function fetchGitHubRepos() {
-    const projectsContainer = document.getElementById('projects-container');
-    if (!projectsContainer) return;
-
-    try {
-        const response = await fetch(`https://api.github.com/users/${CONFIG.GITHUB_USERNAME}/repos?sort=updated&per_page=6`);
-        const repos = await response.json();
-
-        projectsContainer.innerHTML = '';
-
-        repos.forEach(({ name, description, stargazers_count, forks_count, html_url }) => {
-            const card = document.createElement('div');
-            card.classList.add('project-card');
-            card.innerHTML = `
-                <h3>${name.replace(/-/g, ' ')}</h3>
-                <p>${description || I18N[currentLang]['projects.no_description']}</p>
-                <div class="project-meta">
-                    <span>⭐ ${stargazers_count}</span>
-                    <span>🍴 ${forks_count}</span>
-                </div>
-                <a href="${html_url}" class="btn btn-github" target="_blank">
-                    <i class="fab fa-github"></i> ${I18N[currentLang]['projects.view_github']}
-                </a>
-            `;
-            projectsContainer.appendChild(card);
-        });
-    } catch (error) {
-        console.error('Erro ao buscar repositórios:', error);
-    }
-}
-
-// Função para Enviar Formulário
 async function setupContactForm() {
     const contactForm = document.getElementById('contact-form');
     if (!contactForm) return;
 
+    const submitButton = contactForm.querySelector('button[type="submit"]');
+    const submitLabel = submitButton && submitButton.querySelector('[data-i18n]');
+    const status = document.getElementById('contact-form-status');
+    if (!submitButton || !submitLabel || !status) return;
+
     contactForm.addEventListener('submit', async function (e) {
         e.preventDefault();
 
-        const submitButton = contactForm.querySelector('button[type="submit"]');
         submitButton.disabled = true;
-        submitButton.textContent = I18N[currentLang]['form.sending'];
+        submitLabel.textContent = I18N[currentLang]['form.sending'];
+        status.hidden = true;
+        status.className = 'form-status';
 
         try {
             const formData = new FormData(contactForm);
             const formJSON = Object.fromEntries(formData);
-
-            // Enviar para um serviço como EmailJS ou API customizada
-            await fetch('/api/send-email', {
+            const response = await fetch('/api/send-email', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify(formJSON),
             });
-
-            alert(I18N[currentLang]['form.sent_success']);
+            if (!response.ok) throw new Error(`Contact request failed with status ${response.status}`);
+            contactForm.reset();
+            status.textContent = I18N[currentLang]['form.sent_success'];
+            status.classList.add('success');
         } catch (error) {
             console.error('Erro ao enviar formulário:', error);
-            alert(I18N[currentLang]['form.sent_error']);
+            status.textContent = I18N[currentLang]['form.sent_error'];
+            status.classList.add('error');
         } finally {
             submitButton.disabled = false;
-            submitButton.textContent = I18N[currentLang]['form.send'];
+            submitLabel.textContent = I18N[currentLang]['contact.form_submit'];
+            status.hidden = false;
         }
     });
 }
@@ -751,11 +801,11 @@ async function trackVisit() {
 function initPortfolio() {
     initLangSelector();
     initThemeToggle();
+    setupMobileNavigation();
+    setupProjectFilters();
     trackVisit();
     initScrollSpy();
-    renderSkillBars();
     renderProjects();
-    fetchGitHubRepos();
     setupContactForm();
     initCVButtons();
 }

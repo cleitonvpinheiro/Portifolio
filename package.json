@@ -4,7 +4,8 @@
   "description": "Portfólio de contato",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "node --test"
   },
   "dependencies": {
     "@netlify/blobs": "^10.7.4",

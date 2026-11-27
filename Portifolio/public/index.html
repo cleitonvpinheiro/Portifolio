@@ -11,6 +11,7 @@
         content="desenvolvedor full stack, javascript, react, nodejs, python, portfolio, web developer, cleiton pinheiro">
     <meta name="author" content="Cleiton Pinheiro">
     <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://cleitonpinheiro.dev/">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
@@ -18,7 +19,7 @@
     <meta property="og:title" data-i18n="meta.og_title" content="Cleiton Pinheiro - Full Stack Developer">
     <meta property="og:description" data-i18n="meta.og_description"
         content="Desenvolvedor Full Stack especializado em JavaScript, React, Node.js e Python.">
-    <meta property="og:image" content="./Avatar.jpg">
+    <meta property="og:image" content="https://cleitonpinheiro.dev/Avatar.jpg">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
@@ -26,7 +27,7 @@
     <meta property="twitter:title" data-i18n="meta.og_title" content="Cleiton Pinheiro - Full Stack Developer">
     <meta property="twitter:description" data-i18n="meta.og_description"
         content="Desenvolvedor Full Stack especializado em JavaScript, React, Node.js e Python.">
-    <meta property="twitter:image" content="./Avatar.jpg">
+    <meta property="twitter:image" content="https://cleitonpinheiro.dev/Avatar.jpg">
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon"
@@ -82,7 +83,7 @@
                     </div>
                 </a>
             </div>
-            <ul class="nav-links">
+            <ul class="nav-links" id="primary-navigation">
                 <li><a href="#home" class="nav-link active" data-section="home">
                         <i class="fas fa-home"></i>
                         <span data-i18n="nav.home">Início</span>
@@ -143,11 +144,12 @@
                         </button>
                     </div>
                 </div>
-                <div class="nav-toggle">
+                <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false"
+                    data-i18n-aria-label="nav.open_menu" aria-label="Abrir menu">
                     <span></span>
                     <span></span>
                     <span></span>
-                </div>
+                </button>
             </div>
         </div>
     </nav>
@@ -169,10 +171,10 @@
                             Transformo ideias em soluções digitais inovadoras. Especializado em desenvolvimento web
                             moderno com foco em experiência do usuário e performance.
                         </p>
-                      <!--   <div class="hero-buttons">
+                        <div class="hero-buttons">
                             <a href="#projects" class="btn btn-primary" data-i18n="home.cta_projects">Ver Projetos</a>
                             <a href="#contact" class="btn btn-outline" data-i18n="home.cta_contact">Entre em Contato</a>
-                        </div> -->
+                        </div>
                     </div>
                     <div class="hero-image">
                         <div class="profile-card">
@@ -186,7 +188,7 @@
                         </div>
                     </div>
                 </div>
-               <!--  <div class="social-links">
+                <div class="social-links hero-social-links">
                     <a href="https://github.com/cleitonvpinheiro/" class="social-link" target="_blank" rel="noopener noreferrer"
                         aria-label="GitHub">
                         <i class="fab fa-github"></i>
@@ -198,7 +200,7 @@
                     <a href="mailto:cleiton.v.pinheiro@gmail.com" class="social-link" aria-label="Email">
                         <i class="fas fa-envelope"></i>
                     </a>
-                </div> -->
+                </div>
             </div>
             <div class="scroll-indicator">
                 <div class="scroll-arrow"></div>
@@ -215,20 +217,6 @@
                     </p>
                 </div>
                 <div class="about-content">
-                    <div class="about-stats">
-                        <div class="stat-card">
-                            <div class="stat-number">3+</div>
-                            <div class="stat-label" data-i18n="about.stat_experience">Anos de Experiência</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-number">15+</div>
-                            <div class="stat-label" data-i18n="about.stat_projects">Projetos Concluídos</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-number">100%</div>
-                            <div class="stat-label" data-i18n="about.stat_dedication">Dedicação</div>
-                        </div>
-                    </div>
                     <div class="about-text">
                         <div class="about-description">
                             <h3 data-i18n="about.history_title">Minha História</h3>
@@ -379,10 +367,6 @@
                                 </div>
                                 <div class="skill-info">
                                     <h4>HTML5</h4>
-                                    <div class="skill-level">
-                                        <div class="skill-progress" data-level="90"></div>
-                                    </div>
-                                    <span class="skill-percentage">90%</span>
                                 </div>
                             </div>
                             <div class="skill-item">
@@ -391,10 +375,6 @@
                                 </div>
                                 <div class="skill-info">
                                     <h4>CSS3</h4>
-                                    <div class="skill-level">
-                                        <div class="skill-progress" data-level="85"></div>
-                                    </div>
-                                    <span class="skill-percentage">85%</span>
                                 </div>
                             </div>
                             <div class="skill-item">
@@ -403,10 +383,6 @@
                                 </div>
                                 <div class="skill-info">
                                     <h4>JavaScript</h4>
-                                    <div class="skill-level">
-                                        <div class="skill-progress" data-level="80"></div>
-                                    </div>
-                                    <span class="skill-percentage">80%</span>
                                 </div>
                             </div>
                             <div class="skill-item">
@@ -415,10 +391,6 @@
                                 </div>
                                 <div class="skill-info">
                                     <h4>React</h4>
-                                    <div class="skill-level">
-                                        <div class="skill-progress" data-level="80"></div>
-                                    </div>
-                                    <span class="skill-percentage">80%</span>
                                 </div>
                             </div>
                         </div>
@@ -432,10 +404,6 @@
                                 </div>
                                 <div class="skill-info">
                                     <h4>Node.js</h4>
-                                    <div class="skill-level">
-                                        <div class="skill-progress" data-level="75"></div>
-                                    </div>
-                                    <span class="skill-percentage">75%</span>
                                 </div>
                             </div>
                             <div class="skill-item">
@@ -444,10 +412,6 @@
                                 </div>
                                 <div class="skill-info">
                                     <h4>MongoDB</h4>
-                                    <div class="skill-level">
-                                        <div class="skill-progress" data-level="70"></div>
-                                    </div>
-                                    <span class="skill-percentage">70%</span>
                                 </div>
                             </div>
                             <div class="skill-item">
@@ -456,10 +420,6 @@
                                 </div>
                                 <div class="skill-info">
                                     <h4>Express.js</h4>
-                                    <div class="skill-level">
-                                        <div class="skill-progress" data-level="75"></div>
-                                    </div>
-                                    <span class="skill-percentage">75%</span>
                                 </div>
                             </div>
                             <div class="skill-item">
@@ -468,10 +428,6 @@
                                 </div>
                                 <div class="skill-info">
                                     <h4>REST APIs</h4>
-                                    <div class="skill-level">
-                                        <div class="skill-progress" data-level="80"></div>
-                                    </div>
-                                    <span class="skill-percentage">80%</span>
                                 </div>
                             </div>
                         </div>
@@ -485,10 +441,6 @@
                                 </div>
                                 <div class="skill-info">
                                     <h4>Git</h4>
-                                    <div class="skill-level">
-                                        <div class="skill-progress" data-level="85"></div>
-                                    </div>
-                                    <span class="skill-percentage">85%</span>
                                 </div>
                             </div>
                             <div class="skill-item">
@@ -497,10 +449,6 @@
                                 </div>
                                 <div class="skill-info">
                                     <h4>Docker</h4>
-                                    <div class="skill-level">
-                                        <div class="skill-progress" data-level="65"></div>
-                                    </div>
-                                    <span class="skill-percentage">65%</span>
                                 </div>
                             </div>
                             <div class="skill-item">
@@ -509,10 +457,6 @@
                                 </div>
                                 <div class="skill-info">
                                     <h4>AWS</h4>
-                                    <div class="skill-level">
-                                        <div class="skill-progress" data-level="60"></div>
-                                    </div>
-                                    <span class="skill-percentage">60%</span>
                                 </div>
                             </div>
                             <div class="skill-item">
@@ -521,10 +465,6 @@
                                 </div>
                                 <div class="skill-info">
                                     <h4>Linux</h4>
-                                    <div class="skill-level">
-                                        <div class="skill-progress" data-level="80"></div>
-                                    </div>
-                                    <span class="skill-percentage">80%</span>
                                 </div>
                             </div>
                         </div>
@@ -543,13 +483,14 @@
                     </p>
                 </div>
                 <div class="projects-filter">
-                    <button class="filter-btn active" data-filter="all" data-i18n="projects.filter_all">Todos</button>
-                    <button class="filter-btn" data-filter="web" data-i18n="projects.filter_web">Web Apps</button>
-                    <button class="filter-btn" data-filter="mobile" data-i18n="projects.filter_mobile">Mobile</button>
-                    <button class="filter-btn" data-filter="api" data-i18n="projects.filter_api">APIs</button>
-                </div>
-                <div id="github-stats" class="github-stats-container">
-                    <!-- Estatísticas do GitHub serão carregadas dinamicamente -->
+                    <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true"
+                        data-i18n="projects.filter_all">Todos</button>
+                    <button class="filter-btn" type="button" data-filter="web" aria-pressed="false"
+                        data-i18n="projects.filter_web">Web Apps</button>
+                    <button class="filter-btn" type="button" data-filter="mobile" aria-pressed="false"
+                        data-i18n="projects.filter_mobile">Mobile</button>
+                    <button class="filter-btn" type="button" data-filter="api" aria-pressed="false"
+                        data-i18n="projects.filter_api">APIs</button>
                 </div>
                 <div class="projects-grid" id="projects-container">
                     <!-- Projetos adicionados via JavaScript -->
@@ -624,7 +565,7 @@
                         </div>
                     </div>
                     <div class="contact-form-container">
-                        <form class="contact-form" id="contactForm">
+                        <form class="contact-form" id="contact-form">
                             <h3 data-i18n="contact.form_title">Envie uma Mensagem</h3>
                             <div class="form-group">
                                 <label for="name" data-i18n="contact.form_name">Nome</label>
@@ -659,6 +600,7 @@
                                 <i class="fas fa-paper-plane"></i>
                                 <span data-i18n="contact.form_submit">Enviar Mensagem</span>
                             </button>
+                            <p id="contact-form-status" class="form-status" role="status" aria-live="polite" hidden></p>
                         </form>
                     </div>
                 </div>

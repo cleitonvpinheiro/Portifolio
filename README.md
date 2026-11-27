@@ -10,9 +10,9 @@ Este portfólio foi desenvolvido utilizando as seguintes tecnologias:
 
 - **HTML5**: Estruturação das páginas.
 - **CSS3**: Estilização e layout responsivo.
-- **JavaScript**: Para interatividade, incluindo animação de texto e integração com o GitHub.
+- **JavaScript**: Para interatividade, filtros de projetos e suporte a português, inglês e espanhol.
 - **Font Awesome**: Ícones sociais e de habilidades.
-- **GitHub API**: Exibição de informações sobre projetos diretamente do meu perfil no GitHub.
+- **Netlify Functions e Nodemailer**: Envio do formulário de contato por email.
 
 ---
 
@@ -22,25 +22,34 @@ O portfólio conta com as seguintes funcionalidades:
 
 - **Página Inicial**: Apresentação do meu nome e ocupação com animação de texto.
 - **Seção "Sobre Mim"**: Breve descrição da minha carreira e interesses.
-- **Seção de Habilidades**: Exibe as tecnologias que domino com uma barra de progresso.
-- **Seção de Projetos**: Apresenta alguns projetos que desenvolvi, integrando diretamente com o GitHub.
+- **Seção de Habilidades**: Apresenta as tecnologias utilizadas em projetos.
+- **Seção de Projetos**: Destaca projetos selecionados, com descrição, tecnologias e link para o GitHub.
 - **Seção de Contato**: Links para entrar em contato comigo por **email**, **LinkedIn** e **WhatsApp**.
+- **Formulário de contato**: Envia mensagens por uma função serverless.
+
+## Configuração do email
+
+Configure estas variáveis no ambiente de deploy da Netlify (ou em um arquivo `.env` local):
+
+- `SMTP_HOST`: servidor SMTP.
+- `SMTP_PORT`: porta SMTP (normalmente `465` ou `587`).
+- `SMTP_USER`: usuário/endereço de email SMTP.
+- `SMTP_PASS`: senha ou senha de aplicativo SMTP.
+- `CONTACT_EMAIL`: destinatário das mensagens; opcional, usa o email de contato do portfólio por padrão.
+
+Sem as credenciais SMTP, o formulário informa que o serviço está indisponível e não confirma o envio.
 
 ---
 
-## ⚙️ Como Rodar o Projeto
+## ⚙️ Como rodar o projeto
 
-Para rodar o portfólio localmente, siga os passos abaixo:
+1. Clone o repositório e entre na pasta.
+2. Instale as dependências com `npm ci`.
+3. Copie `.env.example` para `.env` e configure as credenciais SMTP para habilitar o formulário.
+4. Inicie o servidor local com `npm start` e abra `http://localhost:3000`.
+5. Execute `npm test` para verificar o envio do formulário.
 
-1. **Clone o repositório**:
-   ```bash
-   git clone https://github.com/cleitonvpinheiro/portfolio.git
-Navegue até o diretório do projeto:
-
-bash
-Copiar código
-cd portfolio
-Abra o arquivo index.html em seu navegador para visualizar o portfólio.
+O deploy está configurado para Netlify. Defina as mesmas variáveis SMTP nas configurações de ambiente do site.
 
 ## 💡 Como Contribuir
 Se você gostaria de sugerir melhorias, corrigir bugs ou contribuir de alguma forma, sinta-se à vontade para:
